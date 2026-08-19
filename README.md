@@ -1,8 +1,8 @@
-# crud_livraria
+# crud_pratos
 
-RF1: Cadastrar Livro: o sistema deve permitir cadastrar livros informando titulo, autor e ano de publicação;
-RF2: Listar Livros: o sistema deve apresentar todos os livros cadastrados;
-RF3: Editar Livros: o sistema deve permitir a alteração de informações de livros já cadastrados;
-RF4: Excluir Livros: o sistema deve permitir a exclusão de informações de livros já cadastrados;
+RF1: Cadastrar Pratos: o sistema deve permitir cadastrar pratos;
+RF2: Listar Pratos: o sistema deve apresentar todos os pratos cadastrados;
+RF3: Editar Pratos: o sistema deve permitir a alteração de informações de pratos já cadastrados;
+RF4: Excluir Pratos: o sistema deve permitir a exclusão de informações de pratos já cadastrados;
 
-(1/2) RNF1: Validação dos Campos: O sistema não deve permitir o cadastro de livros com titulo, autor ou ano vazios.
+(1/2) RNF1: Validação dos Campos: O sistema não deve permitir o cadastro de pratos com informações vazias.

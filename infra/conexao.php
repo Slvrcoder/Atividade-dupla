@@ -3,7 +3,7 @@
 $host = "localhost";
 $usuario = "root";
 $senha = "root";
-$banco = "cadastro_pratos_m2";
+$banco = "cadastro_pratos";
 
 $conexao = new mysqli($host, $usuario, $senha, $banco);
 

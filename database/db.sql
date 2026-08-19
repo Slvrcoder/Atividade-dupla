@@ -1,6 +1,6 @@
 
-CREATE DATABASE cadastro_pratos_m2;
-USE cadastro_pratos_m2;
+CREATE DATABASE cadastro_pratos;
+USE cadastro_pratos;
 
 CREATE TABLE pratos (
     id INT AUTO_INCREMENT PRIMARY KEY,
